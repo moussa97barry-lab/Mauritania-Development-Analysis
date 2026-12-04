@@ -45,9 +45,7 @@ Mauritania achieved substantial human development improvements despite rapid pop
 - mauritania_dashboard.csv
 - dashboard.png
 
-## Lnk
-
-Links
+## Lnks
 
 GitHub Repository:** https://github.com/moussa97barry-lab
 LinkedIn: https://linkedin.com/in/bary-moussa-246392303
